@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-<!--# Shams Rahimzade
+# Shams Rahimzade
 
 **Backend Developer | .NET | SQL**
 
