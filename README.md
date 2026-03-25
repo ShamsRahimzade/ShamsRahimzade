@@ -14,7 +14,7 @@ I have been actively developing projects since 2023, focusing on writing efficie
 
 ## 📫 Contact Me
 [![Email Badge](https://img.shields.io/badge/Email-shamsragimzada@gmail.com-blue?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shamsragimzada@gmail.com)
-[![LinkedIn Badge](https://img.shields.io/badge/LinkedIn-ShamsRagimzada-blue?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/ShamsRagimzada)
+[![LinkedIn Badge](https://img.shields.io/badge/LinkedIn-Shams_Ragimzada-blue?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/Shams_Ragimzada)
 [![GitHub Badge](https://img.shields.io/badge/GitHub-ShamsRahimzade-black?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ShamsRahimzade)
 
 ---
